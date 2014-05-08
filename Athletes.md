@@ -14,3 +14,10 @@ To log a workout, simply select `New Entry` from the navbar. This will direct yo
 **An added feature:** each time you enter a return into the workout text field, a `- ` will automatically be added to the next line for you.
 
 ## Editing A Workout
+To edit a workout you've entered, simply go to your workout log and click the pencil icon next to the workout that you wish to change. A modal box will appear. Here, you can edit the text of your workout or delete the entire workout. As of now, you cannot change the date of the workout. If you wish to change the date, simply delete the workout and then create a new entry for the desired day. **Any changes you make to the workout will be applied to all groups that you are a member of.**
+
+## Checking Team Posts
+The `Team` tab is a very useful hub for your team. Here, coaches will post content for your team to view. This ranges from news posts, to workout guides, to play diagrams, to videos. Make sure to check here often!
+
+## Switching Groups
+To switch group contexts, simply select the dropdown to the right of the `Team` tab (it should contain the name of the current group context you are in). It's as easy as selecting the team to which you wish to switch!
