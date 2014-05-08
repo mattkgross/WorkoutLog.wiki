@@ -20,3 +20,10 @@ Your files are now ready to go!
 In the source files, you will see a file named `workout.sql`. This file contains the schema for the database architecture of the Workout Logger tool. In your database manager tool (this could be PhpMyAdmin, MySQL Workbench, or your host's online database management tool), create a new database named `workout`. Import the sql file into the new database. That's it! Everything should now be set up!
 
 *Note: If you are not deploying this tool to localhost or Windows Azure, you will need to edit `headers/mysql.php` to add the proper connection string for your database.*
+
+## Setting Up PHP Extensions
+If you want the file upload feature to function for your website for workouts and plays, it is essential that you enable the `fileinfo` extension for PHP. For a tutorial on how to do this using EasyPHP, visit [this video]().
+
+For Windows Azure, I am still having difficulties getting this extension working. Keep a watch on [this thread](https://stackoverflow.com/questions/23352228/installing-php-fileinfo-extension-on-azure) - I'll keep it up to date.
+
+For other environments, this should be pretty similar to EasyPHP. Google is your friend!
