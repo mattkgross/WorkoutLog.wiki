@@ -27,3 +27,6 @@ If you want the file upload feature to function for your website for workouts an
 For Windows Azure, I am still having difficulties getting this extension working. Keep a watch on [this thread](https://stackoverflow.com/questions/23352228/installing-php-fileinfo-extension-on-azure) - I'll keep it up to date.
 
 For other environments, this should be pretty similar to EasyPHP. Google is your friend!
+
+## Final Notes
+I really hope this tool proves to be useful to you and your team! If you run into any problems, always feel free to [drop me a line](http://www.mattkgross.com/contact.php).
