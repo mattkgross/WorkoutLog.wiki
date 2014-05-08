@@ -12,3 +12,5 @@ We've put a lot of work into this tool and appreciate any suggestions, praise, c
 If you are an athlete looking to find your way around the site, go [here](Athletes).
 
 If you are looking to be a coach/organizer and set up a group for your team, check out the information [here](Coaches).
+
+If you are a site admin and looking to integrate this tool into your own site, check out this [setup guide](Setup).
