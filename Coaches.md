@@ -19,3 +19,10 @@ You can post a play diagram to outline a specific play that your team plans to r
 
 ### Videos
 You can post a video for your group to see very easily. All that is required is a title and the **EMBED** link to the video. An example (for a YouTube embed link) is given in the default text for the form.
+
+### Danger Zone
+* **Clear News** - Deletes all news posts for the group.
+* **Clear Workouts** - Deletes all workout posts and files for the group.
+* **Clear Plays** - Deletes all play posts and files for the group.
+* **Clear Videos** - Deletes all video posts for the group.
+* **Delete Group** - Deletes the group and all associated posts and files.
