@@ -17,4 +17,4 @@ Start by downloading the latest stable release of this tool [here](../releases).
 Your files are now ready to go!
 
 ## Setting Up The Database
-In the source files, you will see a file named `workout.sql`. This file contains the schema for the database architecture of the Workout Logger tool. 
+In the source files, you will see a file named `workout.sql`. This file contains the schema for the database architecture of the Workout Logger tool. In your database manager tool (this could be PhpMyAdmin, MySQL Workbench, or your host's online database management tool), create a new database named `workout`. Import the sql file into the new database. That's it! Everything should now be set up!
