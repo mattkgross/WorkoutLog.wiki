@@ -22,7 +22,7 @@ In the source files, you will see a file named `workout.sql`. This file contains
 *Note: If you are not deploying this tool to localhost or Windows Azure, you will need to edit `headers/mysql.php` to add the proper connection string for your database.*
 
 ## Setting Up PHP Extensions
-If you want the file upload feature to function for your website for workouts and plays, it is essential that you enable the `fileinfo` extension for PHP. For a tutorial on how to do this using EasyPHP, visit [this video]().
+If you want the file upload feature to function for your website for workouts and plays, it is essential that you enable the `fileinfo` extension for PHP. For a tutorial on how to do this using EasyPHP, visit [this video](http://www.youtube.com/watch?v=KIq85Eq28PM).
 
 For Windows Azure, I am still having difficulties getting this extension working. Keep a watch on [this thread](https://stackoverflow.com/questions/23352228/installing-php-fileinfo-extension-on-azure) - I'll keep it up to date.
 
