@@ -20,6 +20,13 @@ You can post a play diagram to outline a specific play that your team plans to r
 ### Videos
 You can post a video for your group to see very easily. All that is required is a title and the **EMBED** link to the video. An example (for a YouTube embed link) is given in the default text for the form.
 
+### Member Management
+In the members pane on the admin page, you will see a list of all individuals enrolled in your group. By toggling the user icon next to a member's name, you toggle their admin rights - green = admin, black = non-admin.
+
+You will also see a red, crossed circle icon next to each member's name. By clicking this, you remove the corresponding member from the group. **There is no undoing this!** A person will have to rejoin the group manually if you mistakenly remove them.
+
+Finally, there is a blue mail icon next to each member's name. To send an email to a member, simply click this icon. Easy peasy!
+
 ### Danger Zone
 * **Clear News** - Deletes all news posts for the group.
 * **Clear Workouts** - Deletes all workout posts and files for the group.
