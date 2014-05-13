@@ -6,6 +6,7 @@ We've put a lot of work into this tool and appreciate any suggestions, praise, c
 ### Authors
 * Architecture/Site Design: [Matt Gross](http://www.mattkgross.com)
 * Database Engineer: [Matt Gross](http://www.mattkgross.com)
+* SQL Intern: [Don Nguyen](https://github.com/dnguyen22)
 * Site Test: [Matt Bubernak](http://www.mattbubernak.com)
 
 ## Guides
