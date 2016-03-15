@@ -1,5 +1,5 @@
-# Workout Logger
-Welcome to the WorkoutLogger wiki! This site tool was made in order to provide coaches, teams, and organizations with an easy means of tracking player workout progress and a means through which to communicate team news and information to players - all in one centralized, intuitive place.
+# Workout Log
+Welcome to the WorkoutLog wiki! This site tool was made in order to provide coaches, teams, and organizations with an easy means of tracking player workout progress and a means through which to communicate team news and information to players - all in one centralized, intuitive place.
 
 We've put a lot of work into this tool and appreciate any suggestions, praise, criticism, or general comments that you may have. To submit feedback, please use [this form](http://www.mattkgross.com/contact.php).
 
